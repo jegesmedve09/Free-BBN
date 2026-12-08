@@ -19,7 +19,7 @@
 
 Status: Archived / Proof-of-Concept
 This project is currently paused. The core execution engine, memory routines, and UI rendering are implemented and functional as a proof-of-concept.
-
+Update: 08/12/2026 | Free-BBN project is re-starting development. More updates and possibly new revisions of the software will apear
 
 
 ---
@@ -29,7 +29,6 @@ Works on **real PlayStation 2** hardware and **PCSX2**.
 The original PSBBN required both japanese console,OEM network adapter, Sony approved HDD to function.
 FreeBBN, just runs from whatever weird storage media you hacked onto your PS2.
 It be an old USB you found in your grandparents addic, or a brand new shiny SSD you bought in the local store.
-WARNING: Some files contain Eastereggs
 
 **Free-BBN** brings back that **iconic blue glow**, flowing waves, smooth menu animations — but now for **every PS2 owner**:
 
@@ -117,15 +116,6 @@ It's a complete from-scratch homebrew recreation, **source-available from day on
 | USB Mass (Multiple Drives + Multiple Partitions) | ![Supported](https://img.shields.io/badge/Supported-brightgreen) |
 | PS2 HDD (only FAT consoles) | ![Supported](https://img.shields.io/badge/Supported-brightgreen) |
 | MX4SIO | ![Unsupported](https://img.shields.io/badge/unspported-orange) |
-
-### Intellectual Property & Assets
-The "Curse" wallpaper/artwork featured in the free hobbyist version of this software is the property of **@shadydaone** on Instagram.
-It is utilized within this non-commercial homebrew project with the creator's explicit permission. 
-
-- **Artist Profile:** [@shadydaone on Instagram](https://instagram.com/shadydaone)
-- *Note: This asset is strictly excluded from the software's codebase copyright and will not be included in any commercial licensing.*
-
-
 
 ### License
 
