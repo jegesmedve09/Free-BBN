@@ -139,7 +139,8 @@ Read LICENSE file for more information.
 <br>
 
 ### Developer Notes:
-
+> Due to my inability to give a fuck, the developer notes have been temporarily send to the purgatory for refinement.
+<!--
 > **A word from the dev:** (2025-2026 Jan.)
 > 
 > before anyone starts ghossiping about the code having AI —  
@@ -171,3 +172,4 @@ Read LICENSE file for more information.
 > **A word from the dev:** (2026 Jun 6)
 > 
 > meow~ :3
+-->
